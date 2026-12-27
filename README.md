@@ -2,8 +2,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=180&section=header&text=Gourav%20Aggarwal&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Web%20Dev%20%E2%80%A2%20Data%20Analytics%20%E2%80%A2%20DSA&descAlignY=60&descSize=16" width="100%" alt="Gourav Aggarwal Banner" " width="100%" alt="Gourav Aggarwal Banner" />
 </p>
 
-<h2 align="center">Hi, I'm Gourav Aggarwal 👋</h2>
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Building+web+apps+with+React+%26+Tailwind;Exploring+data+with+Python+%26+Power+BI;Solving+DSA+problems+in+C%2B%2B" alt="Typing SVG" />
 </p>
