@@ -1,11 +1,18 @@
-## Hi, I'm Gourav Aggarwal 👋
+<p align="center">
+  <img src="./banner.png" width="100%" alt="Gourav Aggarwal Banner" />
+</p>
+
+<h2 align="center">Hi, I'm Gourav Aggarwal 👋</h2>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Building+web+apps+with+React+%26+Tailwind;Exploring+data+with+Python+%26+Power+BI;Solving+DSA+problems+in+C%2B%2B" alt="Typing SVG" />
+</p>
 
 CSE student building web apps, exploring data analytics, and practicing data structures & algorithms.
 
 - 🔭 Currently working on: [AgriConnect](https://github.com/gouravaggarwal1004/AGRICONNECT) — an AI-powered sustainability & farming prototype
 - 📊 Recently explored: [Employee Attrition Analysis](https://github.com/gouravaggarwal1004/HCL-PROJECT-DATA) with Python & Power BI
-- 💻 Practicing: Data Structures & Algorithms in C++ on [LeetCode](https://leetcode.com/u/cse18_0056/)
-<!-- - 📫 Reach me at: your.email@example.com -->
+- 💻 Practicing: Data Structures & Algorithms in C++ on [LeetCode](https://leetcode.com/u/cse18_0056/) & [CodeChef](https://www.codechef.com/users/cse18_0056)
 
 ---
 
@@ -46,7 +53,12 @@ CSE student building web apps, exploring data analytics, and practicing data str
 ### GitHub Stats
 
 <p align="left">
-  <img height="150" src="https://streak-stats.demolab.com?user=gouravaggarwal1004&hide_border=true&theme=github-dark-blue" alt="GitHub Streak" />
+  <img height="150" src="https://github-readme-stats-eight-theta.vercel.app/api?username=gouravaggarwal1004&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" alt="GitHub Stats" />
+  <img height="150" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=gouravaggarwal1004&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" />
+</p>
+
+<p align="left">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gouravaggarwal1004&theme=github-compact&hide_border=true" width="100%" alt="Activity Graph" />
 </p>
 
 ---
@@ -54,8 +66,6 @@ CSE student building web apps, exploring data analytics, and practicing data str
 ### Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/gouravaggarwal1004)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gourav-aggarwal-808494444)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/cse18_0056/)
-<!-- Uncomment and update the links below when ready:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_HANDLE)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:your.email@example.com)
--->
+[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=flat-square&logo=codechef&logoColor=white)](https://www.codechef.com/users/cse18_0056)
