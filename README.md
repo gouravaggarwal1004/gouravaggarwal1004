@@ -46,8 +46,7 @@ CSE student building web apps, exploring data analytics, and practicing data str
 ### GitHub Stats
 
 <p align="left">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=gouravaggarwal1004&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub Stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gouravaggarwal1004&layout=compact&hide_border=true&theme=transparent" alt="Top Languages" />
+  <img height="150" src="https://streak-stats.demolab.com?user=gouravaggarwal1004&hide_border=true&theme=github-dark-blue" alt="GitHub Streak" />
 </p>
 
 ---
