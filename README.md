@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" width="100%" alt="Gourav Aggarwal Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=180&section=header&text=Gourav%20Aggarwal&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Web%20Dev%20%E2%80%A2%20Data%20Analytics%20%E2%80%A2%20DSA&descAlignY=60&descSize=16" width="100%" alt="Gourav Aggarwal Banner" " width="100%" alt="Gourav Aggarwal Banner" />
 </p>
 
 <h2 align="center">Hi, I'm Gourav Aggarwal 👋</h2>
